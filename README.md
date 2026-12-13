@@ -1,4 +1,3 @@
-# neural-descent-visualizer
 # Neural Descent Lab — Interactive Optimization & Decision Boundary Simulator
 
 An interactive Data Science & Deep Learning simulation web application inspired by TensorFlow Playground. Built from scratch using **NumPy**, **Streamlit**, and **Plotly**, it visualizes how neural network architectures, activation functions, optimizers, and regularization penalties shape non-linear decision boundaries and gradient norms in real time.
